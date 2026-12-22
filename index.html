@@ -36,8 +36,8 @@ body:before{content:"";position:fixed;inset:0;opacity:.5;pointer-events:none;bac
 .message h2{font-size:clamp(22px,5vw,31px);font-weight:normal;line-height:1.35;color:#f4e4bc;margin:16px 0 12px}
 .message p{font:13px/1.7 Arial,sans-serif;color:#d4dbe2;max-width:390px;margin:0 auto}
 .signature{font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#c9a85d;margin-top:24px}
-.postcard-art{display:block;width:min(100%,520px);height:auto;margin:18px auto 22px;border-radius:4px;box-shadow:0 16px 38px #0006;border:1px solid #c9a85d}
-@media(max-width:480px){.postcard-art{width:100%;margin:14px auto 18px}}
+.postcard-frame{width:min(100%,520px);height:300px;overflow:hidden;margin:18px auto 18px;border:1px solid #c9a85d;border-radius:4px;box-shadow:0 16px 38px #0006}.postcard-art{display:block;width:100%;height:auto;margin:0;border:0;border-radius:0}.postcard-caption{font-family:Georgia,serif;color:#f4e4bc;font-size:clamp(17px,3.8vw,22px);line-height:1.45;letter-spacing:.04em;margin:12px auto 22px;max-width:470px;text-align:center;text-shadow:0 1px 5px #0008}
+@media(max-width:480px){.postcard-frame{height:250px;margin:14px auto 14px}}
 button{margin-top:24px;padding:11px 18px;border:1px solid #b99853;border-radius:30px;background:transparent;color:#e8d6a9;font:11px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;cursor:pointer}
 button:hover{background:#ffffff12}
 @media(max-height:650px){.envelope-wrap{height:280px}.envelope{transform:scale(.85)}.open .letter{transform:translateY(-125px)}}
@@ -53,7 +53,10 @@ button:hover{background:#ffffff12}
   </div>
   <div class="hint" id="hint">Pulsa el sobre para abrirlo</div>
   <section class="message" aria-live="polite">
-    <img class="postcard-art" src="./postal-navidad.webp" alt="Postal navideña original con sobre abierto, árbol luminoso y adornos dorados">
+    <div class="postcard-frame"><img class="postcard-art" src="./postal-navidad.webp" alt="Ilustración navideña con árbol luminoso, estrellas y regalos"></div>
+    <div class="postcard-caption">Que 2027 venga cargado de salud, ilusión y grandes momentos.</div>
+    <p>Gracias por formar parte del camino y por todo lo compartido durante este año. Te deseo unas fiestas llenas de alegría y un nuevo año repleto de oportunidades.</p>
+    <div class="signature">¡Felices Fiestas!</div>
     <button id="again" type="button">Volver a cerrar</button>
   </section>
 </main>
