@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071426">
+<title>Felices Fiestas · 2027</title>
+<style>
+:root{--navy:#071426;--navy2:#10243b;--gold:#d8b66a;--cream:#f7f0df}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Georgia,'Times New Roman',serif}
+body{min-height:100vh;display:grid;place-items:center;overflow:hidden;color:var(--cream);background:radial-gradient(ellipse at 50% 35%,#203b59 0,#10243b 38%,#071426 78%)}
+body:before{content:"";position:fixed;inset:0;opacity:.5;pointer-events:none;background-image:radial-gradient(1px 1px at 12% 18%,#f8e6b2 99%,transparent),radial-gradient(1px 1px at 79% 22%,#f8e6b2 99%,transparent),radial-gradient(1px 1px at 35% 77%,#f8e6b2 99%,transparent),radial-gradient(1px 1px at 88% 73%,#f8e6b2 99%,transparent),radial-gradient(1px 1px at 62% 48%,#f8e6b2 99%,transparent);background-size:230px 190px}
+.scene{width:min(92vw,520px);text-align:center;position:relative;z-index:1}
+.kicker{font:11px/1.5 Arial,sans-serif;letter-spacing:.34em;text-transform:uppercase;color:#d9c18a;margin-bottom:26px}
+.envelope-wrap{height:330px;display:grid;place-items:center;perspective:1200px}
+.envelope{position:relative;width:min(82vw,390px);height:250px;cursor:pointer;filter:drop-shadow(0 22px 30px #0008);transform:translateY(12px);transition:transform .5s}
+.envelope:hover{transform:translateY(5px)}
+.back{position:absolute;inset:0;background:linear-gradient(145deg,#193653,#0b1c31);border:1px solid #b99853;border-radius:5px}
+.letter{position:absolute;left:7%;width:86%;height:88%;bottom:5%;padding:28px 20px;background:linear-gradient(145deg,#fffaf0,#eee2c8);color:#18283a;display:flex;flex-direction:column;justify-content:center;align-items:center;box-shadow:0 2px 12px #0003;transition:transform 1s cubic-bezier(.2,.8,.2,1),bottom 1s;z-index:2}
+.letter .small{font:10px Arial,sans-serif;letter-spacing:.25em;text-transform:uppercase;color:#9b7a3d}
+.letter h1{font-size:clamp(23px,5vw,34px);font-weight:normal;line-height:1.2;margin:16px 0 10px;text-align:center}
+.letter p{font-size:14px;line-height:1.6;margin:0;text-align:center}
+.front{position:absolute;inset:0;z-index:3;overflow:hidden;border-radius:5px;background:linear-gradient(145deg,#173451,#0b1b30);clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%);border:1px solid #b99853}
+.front:after{content:"";position:absolute;inset:0;background:linear-gradient(32deg,transparent 49.7%,#b99853 50%,transparent 50.4%),linear-gradient(-32deg,transparent 49.7%,#b99853 50%,transparent 50.4%);opacity:.45}
+.flap{position:absolute;inset:0 0 auto;height:58%;z-index:4;transform-origin:top;transition:transform .8s cubic-bezier(.2,.7,.2,1);background:linear-gradient(155deg,#254765,#10243a);clip-path:polygon(0 0,100% 0,50% 100%);border-top:1px solid #d8b66a}
+.seal{position:absolute;z-index:5;left:50%;top:57%;transform:translate(-50%,-50%);width:48px;height:48px;border-radius:50%;display:grid;place-items:center;color:#10243a;background:radial-gradient(circle at 35% 30%,#f5dfa0,#b88e43 70%);box-shadow:0 2px 8px #0005;font-size:21px;transition:opacity .25s}
+.hint{font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#d7c18e;margin-top:8px;animation:pulse 2s infinite}
+@keyframes pulse{50%{opacity:.55}}
+.open .flap{transform:rotateX(180deg);z-index:1}
+.open .seal{opacity:0}
+.open .letter{transform:translateY(-145px);transition-delay:.35s}
+.open .front{z-index:3}
+.message{opacity:0;transform:translateY(12px);transition:opacity .8s .9s,transform .8s .9s}
+.open+.message{opacity:1;transform:none}
+.message h2{font-size:clamp(22px,5vw,31px);font-weight:normal;line-height:1.35;color:#f4e4bc;margin:16px 0 12px}
+.message p{font:13px/1.7 Arial,sans-serif;color:#d4dbe2;max-width:390px;margin:0 auto}
+.signature{font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#c9a85d;margin-top:24px}
+button{margin-top:24px;padding:11px 18px;border:1px solid #b99853;border-radius:30px;background:transparent;color:#e8d6a9;font:11px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;cursor:pointer}
+button:hover{background:#ffffff12}
+@media(max-height:650px){.envelope-wrap{height:280px}.envelope{transform:scale(.85)}.open .letter{transform:translateY(-125px)}}
+</style>
+</head>
+<body>
+<main class="scene">
+  <div class="kicker">Un deseo para estas fiestas</div>
+  <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Abrir felicitación">
+    <div class="back"></div>
+    <div class="letter"><div class="small">Navidad · 2026</div><h1>Lo mejor está<br>siempre por llegar…</h1><p>Una felicitación especial para ti</p></div>
+    <div class="front"></div><div class="flap"></div><div class="seal">✦</div>
+  </div>
+  <div class="hint" id="hint">Pulsa el sobre para abrirlo</div>
+  <section class="message" aria-live="polite">
+    <h2>Que 2027 venga cargado de salud, ilusión y grandes momentos.</h2>
+    <p>Gracias por formar parte del camino y por todo lo compartido durante este año. Te deseo unas fiestas llenas de alegría y un nuevo año repleto de oportunidades.</p>
+    <div class="signature">¡Felices Fiestas!</div>
+    <button id="again" type="button">Volver a cerrar</button>
+  </section>
+</main>
+<script>
+const envelope=document.getElementById('envelope');
+const hint=document.getElementById('hint');
+function toggle(){const opened=envelope.classList.toggle('open');hint.textContent=opened?'Tu felicitación':'Pulsa el sobre para abrirlo';}
+envelope.addEventListener('click',toggle);
+envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle();}});
+document.getElementById('again').addEventListener('click',()=>{envelope.classList.remove('open');hint.textContent='Pulsa el sobre para abrirlo';});
+</script>
+</body></html>
