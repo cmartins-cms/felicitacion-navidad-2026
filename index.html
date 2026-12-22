@@ -36,6 +36,8 @@ body:before{content:"";position:fixed;inset:0;opacity:.5;pointer-events:none;bac
 .message h2{font-size:clamp(22px,5vw,31px);font-weight:normal;line-height:1.35;color:#f4e4bc;margin:16px 0 12px}
 .message p{font:13px/1.7 Arial,sans-serif;color:#d4dbe2;max-width:390px;margin:0 auto}
 .signature{font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#c9a85d;margin-top:24px}
+.postcard-art{display:block;width:min(100%,430px);height:auto;margin:18px auto 22px;border-radius:4px;box-shadow:0 16px 38px #0006;border:1px solid #c9a85d}
+@media(max-width:480px){.postcard-art{width:100%;margin:14px auto 18px}}
 button{margin-top:24px;padding:11px 18px;border:1px solid #b99853;border-radius:30px;background:transparent;color:#e8d6a9;font:11px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;cursor:pointer}
 button:hover{background:#ffffff12}
 @media(max-height:650px){.envelope-wrap{height:280px}.envelope{transform:scale(.85)}.open .letter{transform:translateY(-125px)}}
@@ -51,6 +53,31 @@ button:hover{background:#ffffff12}
   </div>
   <div class="hint" id="hint">Pulsa el sobre para abrirlo</div>
   <section class="message" aria-live="polite">
+    <svg class="postcard-art" viewBox="0 0 720 470" role="img" aria-label="Postal navideña ilustrada con árbol luminoso, estrellas y regalos" xmlns="http://www.w3.org/2000/svg">
+<defs>
+ <linearGradient id="night" x2="0" y2="1"><stop stop-color="#203b59"/><stop offset="1" stop-color="#071426"/></linearGradient>
+ <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#fff0b8"/><stop offset=".5" stop-color="#d8b66a"/><stop offset="1" stop-color="#9d7435"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#ffe7a0" stop-opacity=".9"/><stop offset="1" stop-color="#ffe7a0" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="720" height="470" fill="url(#night)"/>
+<rect x="17" y="17" width="686" height="436" fill="none" stroke="url(#gold)" stroke-width="2"/>
+<g fill="#f7e8bd" opacity=".8"><circle cx="80" cy="72" r="2"/><circle cx="150" cy="115" r="1.5"/><circle cx="585" cy="82" r="2"/><circle cx="645" cy="145" r="1.5"/><circle cx="550" cy="55" r="1.5"/><circle cx="100" cy="205" r="1.4"/><circle cx="625" cy="240" r="2"/></g>
+<circle cx="360" cy="213" r="175" fill="url(#glow)" opacity=".4"/>
+<g transform="translate(360 225)">
+ <path d="M0 -155 L-20 -110 L-55 -112 L-31 -82 L-82 -75 L-45 -48 L-105 -30 L-57 -5 L-125 18 L-60 35 L-145 65 L-50 67 L-50 112 L50 112 L50 67 L145 65 L60 35 L125 18 L57 -5 L105 -30 L45 -48 L82 -75 L31 -82 L55 -112 L20 -110 Z" fill="#0b302f" stroke="#b18c4a" stroke-width="2"/>
+ <path d="M0 -155 L0 112" stroke="#d8b66a" stroke-width="2" opacity=".65"/>
+ <path d="M-50 112 H50 L40 135 H-40Z" fill="#9b7138"/>
+ <path d="M0 -183 L-12 -160 L12 -160Z" fill="url(#gold)"/>
+ <g fill="url(#gold)"><circle cx="-24" cy="-92" r="7"/><circle cx="32" cy="-66" r="7"/><circle cx="-62" cy="-28" r="7"/><circle cx="54" cy="-7" r="7"/><circle cx="-27" cy="24" r="7"/><circle cx="28" cy="55" r="7"/><circle cx="-76" cy="48" r="7"/></g>
+ <path d="M-24 -92 Q20 -78 32 -66 T-62 -28 T54 -7 T-27 24 T28 55" fill="none" stroke="#f4d98d" stroke-width="3"/>
+</g>
+<g fill="none" stroke="url(#gold)" stroke-width="3"><path d="M72 354 Q120 300 168 354"/><path d="M552 354 Q600 300 648 354"/></g>
+<g><rect x="95" y="360" width="70" height="62" fill="#173451" stroke="#d8b66a" stroke-width="2"/><path d="M130 360 V422 M95 382 H165" stroke="#d8b66a" stroke-width="7"/><rect x="560" y="370" width="64" height="52" fill="#8b302b" stroke="#d8b66a" stroke-width="2"/><path d="M592 370 V422 M560 389 H624" stroke="#d8b66a" stroke-width="6"/></g>
+<g fill="#f7e8bd"><path d="M200 86 l5 12 13 1 -10 8 3 13 -11 -7 -11 7 3 -13 -10 -8 13 -1Z"/><path d="M515 155 l4 10 11 1 -8 7 2 11 -9 -6 -9 6 2 -11 -8 -7 11 -1Z"/></g>
+<path d="M30 430 Q180 407 360 430 T690 430" fill="none" stroke="#f4e4bc" stroke-width="2" opacity=".75"/>
+<text x="360" y="55" fill="#d8b66a" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" letter-spacing="5">NAVIDAD · 2026</text>
+<text x="360" y="400" fill="#f7f0df" text-anchor="middle" font-family="Georgia,serif" font-size="19" letter-spacing="2">QUE LO MEJOR ESTÉ SIEMPRE POR LLEGAR</text>
+</svg>
     <h2>Que 2027 venga cargado de salud, ilusión y grandes momentos.</h2>
     <p>Gracias por formar parte del camino y por todo lo compartido durante este año. Te deseo unas fiestas llenas de alegría y un nuevo año repleto de oportunidades.</p>
     <div class="signature">¡Felices Fiestas!</div>
