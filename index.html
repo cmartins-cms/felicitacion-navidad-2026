@@ -9,7 +9,7 @@
 :root{--navy:#071426;--navy2:#10243b;--gold:#d8b66a;--cream:#f7f0df}
 *{box-sizing:border-box}
 html,body{margin:0;min-height:100%;font-family:Georgia,'Times New Roman',serif}
-body{min-height:100vh;display:grid;place-items:center;overflow:hidden;color:var(--cream);background:radial-gradient(ellipse at 50% 35%,#203b59 0,#10243b 38%,#071426 78%)}
+body{min-height:100vh;display:grid;place-items:center;overflow-x:hidden;overflow-y:auto;color:var(--cream);background:radial-gradient(ellipse at 50% 35%,#203b59 0,#10243b 38%,#071426 78%)}
 body:before{content:"";position:fixed;inset:0;opacity:.5;pointer-events:none;background-image:radial-gradient(1px 1px at 12% 18%,#f8e6b2 99%,transparent),radial-gradient(1px 1px at 79% 22%,#f8e6b2 99%,transparent),radial-gradient(1px 1px at 35% 77%,#f8e6b2 99%,transparent),radial-gradient(1px 1px at 88% 73%,#f8e6b2 99%,transparent),radial-gradient(1px 1px at 62% 48%,#f8e6b2 99%,transparent);background-size:230px 190px}
 .scene{width:min(92vw,520px);text-align:center;position:relative;z-index:1}
 .kicker{font:11px/1.5 Arial,sans-serif;letter-spacing:.34em;text-transform:uppercase;color:#d9c18a;margin-bottom:26px}
@@ -36,7 +36,7 @@ body:before{content:"";position:fixed;inset:0;opacity:.5;pointer-events:none;bac
 .message h2{font-size:clamp(22px,5vw,31px);font-weight:normal;line-height:1.35;color:#f4e4bc;margin:16px 0 12px}
 .message p{font:13px/1.7 Arial,sans-serif;color:#d4dbe2;max-width:390px;margin:0 auto}
 .signature{font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#c9a85d;margin-top:24px}
-.postcard-art{display:block;width:min(100%,430px);height:auto;margin:18px auto 22px;border-radius:4px;box-shadow:0 16px 38px #0006;border:1px solid #c9a85d}
+.postcard-art{display:block;width:min(100%,520px);height:auto;margin:18px auto 22px;border-radius:4px;box-shadow:0 16px 38px #0006;border:1px solid #c9a85d}
 @media(max-width:480px){.postcard-art{width:100%;margin:14px auto 18px}}
 button{margin-top:24px;padding:11px 18px;border:1px solid #b99853;border-radius:30px;background:transparent;color:#e8d6a9;font:11px Arial,sans-serif;letter-spacing:.13em;text-transform:uppercase;cursor:pointer}
 button:hover{background:#ffffff12}
@@ -54,9 +54,6 @@ button:hover{background:#ffffff12}
   <div class="hint" id="hint">Pulsa el sobre para abrirlo</div>
   <section class="message" aria-live="polite">
     <img class="postcard-art" src="./postal-navidad.webp" alt="Postal navideña original con sobre abierto, árbol luminoso y adornos dorados">
-    <h2>Que 2027 venga cargado de salud, ilusión y grandes momentos.</h2>
-    <p>Gracias por formar parte del camino y por todo lo compartido durante este año. Te deseo unas fiestas llenas de alegría y un nuevo año repleto de oportunidades.</p>
-    <div class="signature">¡Felices Fiestas!</div>
     <button id="again" type="button">Volver a cerrar</button>
   </section>
 </main>
